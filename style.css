@@ -1,139 +1,223 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap');
-html {
-  height: 100%;
-  width: 100%;
-
-}
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
 html, body {
-
-  font-family: Inter, sans-pro;
-  font-family: "Big Shoulders", sans-serif;
-  height:100%;
-  animation: intro 5s
+  width: 100%;
+  font-family: "Source Code Pro", monospace;
+  overflow-y: auto;
 }
 
-body {
-  background-image: url('photos/LightMountains.jpg');
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-size: cover;
-  color: black;
-  
+*{
+
+    margin: 0;
+    padding: 0;
+
 }
 
-.sidePadding {
-  padding-left: 5px;
-  padding-right: 5px;
-}
-.myDiv {
-  padding: 50em;
+#header {
+
+  position: fixed;
+  width: 100%;
+  height: 75px;
+  align-items: center;
   text-align: center;
-  width: 60%;
-}
-h1 {
-  font-size: 70px;
-}
-h2 {
-  font-size: 50px;
-}
-p {
-  font-size: 30px;
-}
-#daylight {
-  background-image: url("photos/Sun.png");
-  height: 40px;
-  width: 40px;
-  position: fixed;
-  background-color: none;
-  background-size: cover;
-  bottom: 0;
-  right: 0;
+  justify-content: center;
+  display: flex;
+  background-color: white;
   z-index: 5;
-  margin:7px;
+}
+
+#logo {
+
+    position: absolute;
+    width: 75px; 
+    height: 75px;
+    left: 10%;
 
 }
-#discord {
-  background-image: url("photos/discorddark.png");
-  height: 35px;
-  width: 40px;
-  position: fixed;
-  background-color: none;
-  background-size: cover;
-  bottom: 0;
-  left: 0;
-  z-index: 5;
-  margin:7px;
+
+#logo:hover {
+
+    cursor: pointer;
 
 }
-#insta {
-  background-image: url("photos/instadark.png");
-  height: 40px;
-  width: 40px;
-  position: fixed;
-  background-color: none;
-  background-size: cover;
-  bottom: 40px;
-  left: 0;
-  z-index: 5;
-  margin:5px;
-  margin-right:0px;
+
+#featuredButton {
+
+    left: 17%;
 
 }
-#github {
-  background-image: url("photos/githubdark.png");
-  height: 40px;
-  width: 40px;
-  position: fixed;
-  background-color: none;
-  background-size: cover;
-  bottom: 80px;
-  left: 0;
-  z-index: 5;
-  margin:5px;
-  margin-right:0px;
+
+#productsButton {
+
+    left: 25%;
 
 }
-.header {
-  position: absolute;
-  z-index: 9;
-  top: 50%;
-  left: 50%;
-  text-align: center;
-  
-  transform: translate(-50%, -50%);
-  animation: intro 5s;
+
+#entertainmentButton {
+
+    left: 33%;
+
 }
-.lower {
-  text-align: left;
-  width: 100%;
+
+#toolsButton {
+
+    left: 39%;
+
 }
-.ach {
-  text-align: left;
-  width: 100%;
+
+#aboutButton {
+
+    right: 18%;
+    justify-content: flex-end;
+    display: flex;
+
 }
-.footer {
-  width: 100%;
+
+#contactsButton {
+
+    right: 10%;
+    justify-content: flex-end;
+    display: flex;
+
 }
-a {
-  font-size: 35px;
+
+.banner {
+
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    z-index: 0;
+    overflow: hidden;
+    justify-content: center;
+    display: flex;
 }
-.actfooter {
-  background-color: rgba(0,0, 0, 0.5);
-  text-align: center;
-  width: 100%;
+
+#stpBanner {
+    padding-top: 75px;
+    background-image: url(photos/stpBG.jpg);
+    background-position: center;
+    background-size: cover;
+
 }
-.main {
-  position: relative;
-  top: 100vh;
-  padding-right: 10em;
-  padding-left: 10em;
-  animation: intro 5s;
+
+#stpTitle {
+
+    position: absolute;
+    width: 400px;
+    height: 100px;
+    top: 100px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    gap: 5px;
+    z-index: 1;
+
 }
-@keyframes intro {
-  0% { opacity: 0; }
-  100% { opacity: 1; }
+
+#stpImage {
+
+    position: absolute;
+    width: 567px;
+    height: 425px;
+    top: 220px;
+    z-index: 0;
+
 }
+
+#scrosBanner {
+
+    background-image: url(photos/DarkMountains.png);
+    background-size: cover;
+    background-position: center;
+    top: 685px;
+    color: white;
+}
+
+#scrosTitle {
+
+    position: absolute;
+    width: 400px;
+    height: 100px;
+    top: 40px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    gap: 5px;
+    z-index: 1;
+
+}
+
+#scrosImage {
+
+    position: absolute;
+    width: 755px;
+    height: 425px;
+    top: 160px;
+    z-index: 0;
+
+}
+
+#slsBanner {
+
+    background-image: url(photos/slsBG.png);
+    background-size: cover;
+    background-position: center;
+    top: 1295px;
+    color: white;
+}
+
+#slsTitle {
+
+    position: absolute;
+    width: 400px;
+    height: 100px;
+    top: 40px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    gap: 5px;
+    z-index: 1;
+
+}
+
+#slsImage {
+
+    position: absolute;
+    width: 567px;
+    height: 425px;
+    top: 160px;
+    z-index: 0;
+
+}
+
+.headerLink {
+
+    position: absolute;
+    width: 50px; 
+    height: 50px;
+    align-items: center;
+    text-align: left;
+    justify-content: flex-start;
+    display: flex;
+
+}
+
+.headerLink:hover {
+
+    cursor: pointer;
+
+    text-decoration: underline;
+
+}
+
+.bordered {
+
+    border: solid black 2px;
+
+}
+
 ::-webkit-scrollbar {
     width: 10px;
     height: 8px
@@ -144,9 +228,40 @@ a {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #FF7276
+    background: red
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #FF7276
+    background: red
+}
+
+h1 {
+
+    font-size: 40px;
+
+}
+
+h2 {
+
+    font-size: 27px;
+
+}
+
+p {
+
+    font-size: 19px;
+
+}
+
+a {
+    
+    color: #444444;
+
+}
+
+a:hover {
+
+    cursor: pointer;
+
+
 }

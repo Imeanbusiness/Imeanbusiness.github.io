@@ -1,7 +1,35 @@
 var device = "null"
+
 var darkmode = false
+
 const webname = "Imeanbusiness"
+
 const ua = navigator.userAgent
+
+const Constants = {
+
+    REFERENCESIZE: 1920 * 1080,
+
+}
+
+function resizeWindow() {
+    let windowHeight = window.innerHeight;
+    let windowWidth = window.innerWidth;
+
+    let ZoomLevel = 1;
+    ZoomLevel = Math.sqrt((windowHeight * windowWidth) / Constants.REFERENCESIZE);
+
+    document.body.style.zoom = ZoomLevel;
+    try {
+
+      document.getElementById("featuredBanner").style.height = ("100" / ZoomLevel) + "vh";
+      document.getElementById("tryItBanner").style.height = "calc(" + ("100" / ZoomLevel) + "vh - 75px)";
+
+    } catch{
+
+    }
+}
+
 if (/Mobile|Android|iP(hone|od)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)/.test(ua)) {
   device = "phone"
 } else if (/(tablet|ipad|playbook|silk)|(android(?!.*mobi))/i.test(ua)) {
@@ -95,3 +123,19 @@ function godark() {
   } 
   localStorage.setItem(webname+"/darkmode", JSON.stringify(darkmode))
 }
+
+resizeWindow();
+
+setInterval(resizeWindow, 16);
+
+document.getElementById("logo").addEventListener("click", () => {
+
+  window.location.href = "index.html";
+
+});
+
+document.getElementById("featuredButton").addEventListener("click", () => {
+
+  window.location.href = "shanTechPro.html";
+
+});
