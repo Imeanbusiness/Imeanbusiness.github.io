@@ -1,0 +1,133 @@
+body {
+
+    color: white;
+
+}
+
+#header {
+
+    color: black;
+
+}
+
+#featuredBanner {
+    position: fixed;
+    height: 100vh;
+    background-image: url("scrosPhotos/bg1.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 0;
+    text-shadow: 1px 1px 2px black;
+}
+
+#featuredLayout {
+
+    height: 850px;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    gap: 10px;
+    grid-template-rows: 140px 700px;
+
+}
+
+#dummySpacer {
+
+    position: relative;
+    height: 100vh;
+    z-index: -999;
+
+
+}
+
+#featuredTitle {
+
+    position: absolute;
+    width: 400px;
+    height: 100px;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    gap: 5px;
+}
+
+
+#featuredImage {
+    
+    position: absolute;
+    width: 900px;
+    height: 506px;
+    top: 55%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    
+}
+
+.contentBanner {
+
+    position: relative;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    background-color: #e0e0e0;
+    z-index: 2;
+    text-shadow: 1px 1px 2px black;
+
+
+}
+
+.dummyBanner {
+
+    position: relative;
+
+}
+
+#tryItBanner {
+
+    text-shadow: 1px 1px 2px black;
+    position: relative;
+    display: grid;
+    gap: 10px;
+    grid-template-rows: 90px 820px;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    background-color: #e0e0e0;
+    height: 100vh;
+    z-index: 2;
+
+
+
+}
+
+.iframeTryIt {
+
+    background-color: #ffffff;
+
+}
+
+.contentText {
+    width: 400px;
+    text-align: left;
+}
+
+.contentImage {
+    width: 400px;
+    height: 400px;
+
+}
+
+a {
+
+    color: #555555;
+
+}

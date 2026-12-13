@@ -2,16 +2,26 @@
     position: static;
     background-color: #eeeeee;
     height: 100vh;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+}
+
+#featuredLayout {
+
+    height: 850px;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    gap: 10px;
+    grid-template-rows: 140px 700px;
+
 }
 
 #featuredTitle {
-
-    position: absolute;
     width: 400px;
     height: 100px;
-    top: 50%;
-    left: 25%;
-    transform: translate(-50%, -50%);
     flex-direction: column;
     justify-content: center;
     text-align: center;
@@ -23,13 +33,10 @@
 
 
 #featuredImage {
-    
-    position: absolute;
+
     width: 900px;
     height: 675px;
-    top: 55%;
-    left: 70%;
-    transform: translate(-50%, -50%);
+
     
 }
 

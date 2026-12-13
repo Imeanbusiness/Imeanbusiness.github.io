@@ -24,6 +24,7 @@ function resizeWindow() {
 
       document.getElementById("featuredBanner").style.height = ("100" / ZoomLevel) + "vh";
       document.getElementById("tryItBanner").style.height = "calc(" + ("100" / ZoomLevel) + "vh - 75px)";
+      document.getElementById("dummySpacer").style.height = ("100" / ZoomLevel) + "vh";
 
     } catch{
 

@@ -126,11 +126,12 @@ html, body {
 
 #scrosBanner {
 
-    background-image: url(photos/DarkMountains.png);
+    background-image: url(scrosPhotos/bg1.jpg);
     background-size: cover;
     background-position: center;
     top: 685px;
     color: white;
+    text-shadow: 1px 1px 2px black;
 }
 
 #scrosTitle {
@@ -165,6 +166,7 @@ html, body {
     background-position: center;
     top: 1295px;
     color: white;
+    text-shadow: 1px 1px 2px black;
 }
 
 #slsTitle {
