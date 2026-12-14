@@ -3,6 +3,7 @@ html, body {
   width: 100%;
   font-family: "Source Code Pro", monospace;
   overflow-y: auto;
+  overflow-x: hidden;
 }
 
 *{
@@ -52,7 +53,7 @@ html, body {
 
 }
 
-#entertainmentButton {
+#gamesButton {
 
     left: 33%;
 
@@ -126,7 +127,7 @@ html, body {
 
 #scrosBanner {
 
-    background-image: url(scrosPhotos/bg1.jpg);
+    background-image: url(photos/scrosBG.jpg);
     background-size: cover;
     background-position: center;
     top: 685px;
