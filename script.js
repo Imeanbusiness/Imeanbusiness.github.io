@@ -96,22 +96,41 @@ document.getElementById("toolsButton").addEventListener("click", () => {
 });
 
 
+try {
 
-document.getElementById("product1").addEventListener("click", () => {
+  document.getElementById("product1").addEventListener("click", () => {
 
-  window.location.href = "shanTechPro.html";
+    window.location.href = "shanTechPro.html";
 
-});
+  });
+
+} catch {
 
 
-document.getElementById("product2").addEventListener("click", () => {
+}
 
-  window.location.href = "ScrOS.html";
+try {
 
-});
+  document.getElementById("product2").addEventListener("click", () => {
 
-document.getElementById("product3").addEventListener("click", () => {
+    window.location.href = "ScrOS.html";
 
-  window.location.href = "shansLastStand.html";
+  });
 
-});
+} catch {
+
+
+}
+
+try {
+
+  document.getElementById("product3").addEventListener("click", () => {
+
+    window.location.href = "shansLastStand.html";
+
+  });
+
+} catch {
+
+
+}
