@@ -95,6 +95,12 @@ document.getElementById("toolsButton").addEventListener("click", () => {
 
 });
 
+document.getElementById("aboutButton").addEventListener("click", () => {
+
+  window.location.href = "about.html";
+
+});
+
 
 try {
 
